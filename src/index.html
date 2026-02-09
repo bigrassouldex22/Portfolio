@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio professionnel - Développeur Web">
+    <title>Mohamed Rassoul Niengue</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <header class="bg-white shadow-md fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                
+                <div class="text-2xl font-bold text-blue-600">
+                    RG
+                </div>
+                
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="#hero" class="text-gray-700 hover:text-blue-600 transition">Accueil</a></li>
+                    <li><a href="#about" class="text-gray-700 hover:text-blue-600 transition">À propos</a></li>
+                    <li><a href="#education" class="text-gray-700 hover:text-blue-600 transition">Formation</a></li>
+                    <li><a href="#experience" class="text-gray-700 hover:text-blue-600 transition">Expériences</a></li>
+                    <li><a href="#skills" class="text-gray-700 hover:text-blue-600 transition">Compétences</a></li>
+                    <li><a href="#projects" class="text-gray-700 hover:text-blue-600 transition">Projets</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a></li>
+                </ul>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden mt-4">
+                <ul class="flex flex-col space-y-4">
+                    <li><a href="#hero" class="text-gray-700 hover:text-blue-600 transition block">Accueil</a></li>
+                    <li><a href="#about" class="text-gray-700 hover:text-blue-600 transition block">À propos</a></li>
+                    <li><a href="#education" class="text-gray-700 hover:text-blue-600 transition block">Formation</a></li>
+                    <li><a href="#experience" class="text-gray-700 hover:text-blue-600 transition block">Expériences</a></li>
+                    <li><a href="#skills" class="text-gray-700 hover:text-blue-600 transition block">Compétences</a></li>
+                    <li><a href="#projects" class="text-gray-700 hover:text-blue-600 transition block">Projets</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-blue-600 transition block">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-600 via-blue-700 to-purple-700 text-white pt-20">
+        <div class="container mx-auto px-6 text-center fade-in-up">
+            <div class="mb-8">
+                <img src="image/WhatsApp Image 2026-02-09 at 09.54.28.jpeg" alt="Photo de profil" class="w-40 h-40 rounded-full mx-auto border-4 border-white shadow-2xl object-cover">
+                
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                Mohamed Rassoul Niengue
+            </h1>
+            
+            <p class="text-xl md:text-3xl mb-2 text-blue-100">
+                Développeur Web 
+            </p>
+            
+            <p class="text-lg md:text-xl mb-8 text-blue-200 max-w-2xl mx-auto">
+                Passionné par la création d'expériences web modernes et intuitives
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-white text-blue-700 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-envelope mr-2"></i> Me contacter
+                </a>
+                <a href="#projects" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-blue-700 transition transform hover:scale-105">
+                    <i class="fas fa-folder-open mr-2"></i> Voir mes projets
+                </a>
+            </div>
+            
+            <div class="mt-12 flex justify-center space-x-6">
+                <a href="https://github.com/bigrassouldex22" target="_blank" class="text-white hover:text-blue-200 transition transform hover:scale-110">
+                    <i class="fab fa-github text-3xl"></i>
+                </a>
+                <a href="https://linkedin.com/in/www.linkedin.com/in/rassoul-gningue-9b30b939a" target="_blank" class="text-white hover:text-blue-200 transition transform hover:scale-110">
+                    <i class="fab fa-linkedin text-3xl"></i>
+                </a>
+                <a href="https://twitter.com/bigrassouldex22" target="_blank" class="text-white hover:text-blue-200 transition transform hover:scale-110">
+                    <i class="fab fa-twitter text-3xl"></i>
+                </a>
+                <a href="mailto:gninguerassoul0@gmail.com" class="text-white hover:text-blue-200 transition transform hover:scale-110">
+                    <i class="fas fa-envelope text-3xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-gray-800 mb-12">
+                À propos de moi
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="image/WhatsApp Image 2026-02-09 at 10.05.33.jpeg" alt="À propos" class="rounded-lg shadow-xl">
+                   
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">
+                        Développeur passionné et créatif
+                    </h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Bonjour ! Je suis Mohamet Rassoul Niengue, développeur web  basé à Dakar. 
+                        Avec deux années d'expérience dans le développement web, je me spécialise dans 
+                        la création d'interfaces utilisateur modernes et performantes.
+                    </p>
+                    
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Ma passion pour le code a commencé depuis mon enfance.
+                         Depuis, je n'ai cessé d'apprendre et de me perfectionner 
+                        dans les technologies les plus récentes.
+                    </p>
+                    
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Je crois fermement que la créativité et la technique peuvent se combiner pour 
+                        créer des expériences web exceptionnelles. Mon objectif est de transformer 
+                        chaque projet en une solution élégante et efficace.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-blue-600 mr-2"></i>
+                            <span class="text-gray-700">📍 DAKAR,SENEGAL</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-briefcase text-blue-600 mr-2"></i>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="inline-block mt-6 bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition transform hover:scale-105">
+                        Travaillons ensemble
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-gray-800 mb-12">
+                Formation
+            </h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-6 hover:shadow-xl transition">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 rounded-full p-4 mr-6">
+                            <i class="fas fa-graduation-cap text-blue-600 text-3xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                                <h3 class="text-2xl font-bold text-gray-800">
+                                    Licence en genie informatique
+                                </h3>
+                                <span class="text-blue-600 font-semibold">
+                                    En cours
+                                </span>
+                            </div>
+                            <p class="text-gray-600 font-semibold mb-2">
+                                UNIPRO - DAKAR
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            
+    </section>
+
+    <section id="experience" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-gray-800 mb-12">
+                Expériences Professionnelles
+            </h2>
+            
+            <div class="max-w-4xl mx-auto">
+                
+                <div class="relative border-l-4 border-blue-600 pl-8 pb-12 ml-4">
+                    <div class="absolute -left-3 top-0 w-6 h-6 bg-blue-600 rounded-full"></div>
+                     
+                    <div class="bg-gray-50 rounded-lg p-6 shadow-lg hover:shadow-xl transition">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+                            <h3 class="text-2xl font-bold text-gray-800">
+                                Technicien
+                            </h3>
+                            <span class="text-blue-600 font-semibold">
+                                Présent
+                            </span>
+                        </div>
+                        
+                        <p class="text-gray-700 font-semibold mb-3">
+                            <i class="fas fa-building mr-2 text-blue-600"></i>
+                            GATS - DAKAR
+                        </p>
+                        
+                        <p class="text-gray-600 mb-4">
+                            IT
+                        </p>
+                        
+                        <div class="mt-4 flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">HTML/CSS</span>
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">React</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative border-l-4 border-purple-600 pl-8 pb-12 ml-4">
+                    <div class="absolute -left-3 top-0 w-6 h-6 bg-purple-600 rounded-full"></div>
+                    
+                    <div class="bg-gray-50 rounded-lg p-6 shadow-lg hover:shadow-xl transition">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+                            <h3 class="text-2xl font-bold text-gray-800">
+                                Stagiaire
+                            </h3>
+                            <span class="text-purple-600 font-semibold">
+                                Un Mois
+                            </span>
+                        </div>
+                        
+                        <p class="text-gray-700 font-semibold mb-3">
+                            <i class="fas fa-building mr-2 text-purple-600"></i>
+                            TGI - DAKAR
+                        </p>
+                        
+                        <p class="text-gray-600 mb-4">
+                           cablage
+                        </p>
+                        
+                        
+                        <div class="mt-4 flex flex-wrap gap-2">
+                            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm">Cablage Réseaux</span>
+                            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm">Montage RJ45</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-gray-800 mb-12">
+                Compétences Techniques
+            </h2>
+            
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8">
+                    
+                    <div class="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition transform hover:-translate-y-2">
+                        <div class="text-center mb-6">
+                            <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-code text-blue-600 text-4xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800">Langages</h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">HTML/CSS</span>
+                                    <span class="text-gray-600">90%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-blue-600 h-3 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">JavaScript</span>
+                                    <span class="text-gray-600">85%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-blue-600 h-3 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">Python</span>
+                                    <span class="text-gray-600">75%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-blue-600 h-3 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition transform hover:-translate-y-2">
+                        <div class="text-center mb-6">
+                            <div class="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-layer-group text-purple-600 text-4xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800">Frameworks</h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">React</span>
+                                    <span class="text-gray-600">80%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-purple-600 h-3 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">Tailwind CSS</span>
+                                    <span class="text-gray-600">90%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-purple-600 h-3 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">Bootstrap</span>
+                                    <span class="text-gray-600">85%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-purple-600 h-3 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition transform hover:-translate-y-2">
+                        <div class="text-center mb-6">
+                            <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-tools text-green-600 text-4xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800">Outils</h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">Git & GitHub</span>
+                                    <span class="text-gray-600">85%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-green-600 h-3 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">VS Code</span>
+                                    <span class="text-gray-600">95%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-green-600 h-3 rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold text-gray-700">Figma</span>
+                                    <span class="text-gray-600">70%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-3">
+                                    <div class="bg-green-600 h-3 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 bg-white rounded-lg shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Autres Compétences</h3>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-semibold">EXCEL</span>
+                        <span class="bg-purple-100 text-purple-700 px-4 py-2 rounded-full font-semibold">JAVA</span>
+                        <span class="bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full font-semibold">MySQL</span>
+                        <span class="bg-pink-100 text-pink-700 px-4 py-2 rounded-full font-semibold">WordPress</span>
+                        <span class="bg-teal-100 text-teal-700 px-4 py-2 rounded-full font-semibold">Node.js</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-gray-800 mb-12">
+                Mes Projets
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="relative h-64 bg-gradient-to-br from-blue-400 to-purple-500 overflow-hidden">
+                        <img src="image/WhatsApp Image 2026-02-09 at 10.36.17.jpeg" alt="Projet 1" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                            PROJET IMMOBILIER
+                        </h3>
+                        
+                        <p class="text-gray-600 mb-4">
+                            Objectif :
+Développer une application de gestion immobilière pour faciliter l’administration des biens, des clients et des transactions.
+Problème résolu :
+Réduire la gestion manuelle (papier / fichiers désorganisés), éviter les erreurs et améliorer le suivi des ventes et locations.
+Fonctionnalités principales :
+
+
+Ajout, modification et suppression des biens
+
+
+Gestion des clients
+
+
+Enregistrement des ventes et locations
+
+
+Recherche et affichage des informations
+
+
+Résultats obtenus :
+Une gestion plus rapide, organisée et fiable des opérations immobilières, avec un gain de temps et une meilleure traçabilité des données.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-semibold">HTML</span>
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-semibold">CSS</span>
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-semibold">JavaScript</span>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <a href="https://github.com/VOTRE-USERNAME/projet1" target="_blank" class="flex-1 bg-gray-800 text-white text-center px-4 py-2 rounded-lg hover:bg-gray-700 transition">
+                                <i class="fab fa-github mr-2"></i> Code
+                            </a>
+                            <a href="https://votre-projet1.vercel.app" target="_blank" class="flex-1 bg-blue-600 text-white text-center px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                                <i class="fas fa-external-link-alt mr-2"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="relative h-64 bg-gradient-to-br from-green-400 to-blue-500 overflow-hidden">
+                        <img src="image/WhatsApp Image 2026-02-09 at 10.42.10.jpeg" alt="Projet 2" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                            Site vente en ligne  
+                        </h3>
+                        
+                        <p class="text-gray-600 mb-4">
+                            Objectif :
+Créer un site e-commerce permettant aux utilisateurs d’acheter des produits facilement en ligne.
+
+Problème résolu :
+Faciliter l’accès aux produits sans déplacement et simplifier la gestion des ventes pour les commerçants.
+
+Fonctionnalités principales :
+
+Catalogue de produits avec images et prix
+
+Ajout au panier
+
+Commande et paiement en ligne
+
+Gestion des comptes clients
+
+Suivi des commandes
+
+Résultats obtenus :
+Une plateforme pratique, rapide et accessible, améliorant l’expérience client et augmentant les ventes du commerçant.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">HTML</span>
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">CSS</span>
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">Wordpress</span>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <a href="https://github.com/VOTRE-USERNAME/projet2" target="_blank" class="flex-1 bg-gray-800 text-white text-center px-4 py-2 rounded-lg hover:bg-gray-700 transition">
+                                <i class="fab fa-github mr-2"></i> Code
+                            </a>
+                            <a href="https://votre-projet2.vercel.app" target="_blank" class="flex-1 bg-blue-600 text-white text-center px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                                <i class="fas fa-external-link-alt mr-2"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                
+    </section>
+
+    <section id="contact" class="py-20 bg-gradient-to-br from-blue-600 to-purple-700 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">
+                Contactez-moi
+            </h2>
+            
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+            
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Restons en contact</h3>
+                    <p class="text-blue-100 mb-8">
+                        Je suis toujours ouvert à discuter de nouveaux projets, d'idées créatives 
+                        ou d'opportunités de collaboration. N'hésitez pas à me contacter !
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-white bg-opacity-20 rounded-full p-4 mr-4">
+                                <i class="fas fa-envelope text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">Email</p>
+                                <a href="mailto:votre.email@example.com" class="text-blue-100 hover:text-white transition">
+                                    gninguerassoul0@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-white bg-opacity-20 rounded-full p-4 mr-4">
+                                <i class="fas fa-phone text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">Téléphone</p>
+                                <a href="tel:+221XXXXXXXXX" class="text-blue-100 hover:text-white transition">
+                                    +221 774646516
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-white bg-opacity-20 rounded-full p-4 mr-4">
+                                <i class="fas fa-map-marker-alt text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">MARISTE</p>
+                                <p class="text-blue-100">DAKAR, SENEGAL</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <p class="font-semibold mb-4">Suivez-moi</p>
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/bigrassouldex22" target="_blank" class="bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-4 transition transform hover:scale-110">
+                                <i class="fab fa-github text-2xl"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/www.linkedin.com/in/rassoul-gningue-9b30b939a" target="_blank" class="bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-4 transition transform hover:scale-110">
+                                <i class="fab fa-linkedin text-2xl"></i>
+                            </a>
+                            <a href="https://twitter.com/bigrassouldex22" target="_blank" class="bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-4 transition transform hover:scale-110">
+                                <i class="fab fa-twitter text-2xl"></i>
+                            </a>
+                            <a href="https://instagram.com/moneybagg_rassoul" target="_blank" class="bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-4 transition transform hover:scale-110">
+                                <i class="fab fa-instagram text-2xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-2xl p-8">
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-gray-700 font-semibold mb-2">Nom complet</label>
+                            <input type="text" id="name" name="name" required 
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition text-gray-800">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition text-gray-800">
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-gray-700 font-semibold mb-2">Sujet</label>
+                            <input type="text" id="subject" name="subject" required 
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition text-gray-800">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 font-semibold mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" required 
+                                      class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition resize-none text-gray-800"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-bold py-4 rounded-lg hover:from-blue-700 hover:to-purple-700 transition transform hover:scale-105 shadow-lg">
+                            <i class="fas fa-paper-plane mr-2"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                
+               
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">RG</h3>
+                    <p class="text-gray-400">
+                        Développeur web passionné, créant des expériences digitales 
+                        modernes et performantes.
+                    </p>
+                </div>
+                
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Liens rapides</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#hero" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">À propos</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-white transition">Projets</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Me suivre</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="https://github.com/bigrassouldex22" target="_blank" class="text-gray-400 hover:text-white transition transform hover:scale-110">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/www.linkedin.com/in/rassoul-gningue-9b30b939a" target="_blank" class="text-gray-400 hover:text-white transition transform hover:scale-110">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                        <a href="https://twitter.com/bigrassouldex22" target="_blank" class="text-gray-400 hover:text-white transition transform hover:scale-110">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="mailto:votre.email@example.com" class="text-gray-400 hover:text-white transition transform hover:scale-110">
+                            <i class="fas fa-envelope text-2xl"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400">
+                        📧 gninguerassoul0@gmail.com<br>
+                        📍 DAKAR, SENEGAL
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">
+                    &copy; 2026 <span class="text-white font-semibold">RG</span>. 
+                    Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script>
+        
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('text-blue-600');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('text-blue-600');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
